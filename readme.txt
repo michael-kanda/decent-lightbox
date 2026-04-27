@@ -50,3 +50,7 @@ It uses `role="dialog"`, `aria-modal`, ESC to close, focus trap on the close but
 
 = 1.0.0 =
 Initial release.
+
+----------------------------------
+Developed with ❤️ by Michael Kanda
+https://designare.at
